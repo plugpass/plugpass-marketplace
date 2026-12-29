@@ -16,7 +16,7 @@
         "source": "git-subdir",
         "url": "https://github.com/plugpass/plugins-public.git",
         "path": "brainstorm",
-        "sha": "ff219649f12eb49a61508ba3a0a5a618f4f44b7e"
+        "sha": "1bbae51855607562e6b2ce22232a79876b6082b6"
       }
     },
     {
@@ -29,7 +29,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/plugpass/publisher-plugin.git",
-        "sha": "dd3321e33e43ed2f4865fc394f5287a90bc68ff2"
+        "sha": "4262425534e144eac343f4a1605d43a6c56aea75"
       }
     }
   ]
